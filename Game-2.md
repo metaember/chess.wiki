@@ -11,7 +11,7 @@ https://lichess.org/12HzHVx9
 1. Nb1c3 f7f6 2. e2e3 d7d6 3. Bf1c4 g7g6 4. Ng1f3 Nb8c6 5. Qd1e2 Nc6e5 6. Bc4b5 Ke8f7 7. Nf3xe5 d6xe5 8. Bb5c4 Kf7g7 9. e3e4 e7e6 10. Qe2e3 Bc8d7 11. Ke1d1 Qd8e7 12. Nc3b5 Bd7xb5 13. Bc4xb5 Qe7c5 14. Qe3xc5 Bf8xc5 15. f2f4 e5xf4 16. Rh1f1 g6g5 17. Bb5c4 Ra8e8 18. Ra1b1 Ng8h6 19. h2h4 Bc5f8 20. h4xg5 f6xg5 21. Rf1h1 Nh6g4 22. Kd1e2 Ng4e5 23. Bc4b3 b7b5 24. Rh1h2 Ne5c6 25. c2c3 Nc6d8 26. Ke2f3 Kg7f6 27. d2d3 a7a5 28. Bb3c2 b5b4 29. Bc1d2 Kf6g6 30. Bc2a4 c7c6 31. c3xb4 Bf8xb4 32. Bd2xb4 a5xb4 33. g2g3 Rh8g8 34. Rh2g2 Re8f8 35. Ba4b3 c6c5 36. Kf3f2 c5c4 37. Bb3xc4 b4b3 38. Bc4xb3 Rg8g7 39. g3xf4 Rf8xf4 40. Kf2e2 e6e5 41. Rb1g1 h7h6 42. Rg1f1 Nd8c6 43. Rf1xf4 e5xf4 44. Bb3a4 Rg7f7 45. Ke2d1 Rf7f6 46. Rg2c2 Nc6b4 47. Ba4e8 Kg6g7 48. Rc2c7 Kg7f8 49. Be8b5 Nb4xa2 50. Rc7c8 Kf8e7 
 ```
 
-
+```
 Nb4xc2 black moves knight from b4 to c2 capturing white pawn at c2
 Nc3e4 white moves knight from c3 to e4
 Nc6b4 black moves knight from c6 to b4
@@ -2410,4 +2410,4 @@ move 50: black moves king from f8 to e7 (Kf8e7 - elapsed: 0.766668s)
  . . . ♙ . . . .
  ♞ ♙ . . . . . .
  . . . ♔ . . . .
-
+```
