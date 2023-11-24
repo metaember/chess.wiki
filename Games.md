@@ -1,0 +1,1 @@
+Games this bot played, mostly against itself.
