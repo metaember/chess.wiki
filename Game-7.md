@@ -1,15 +1,14 @@
 depth 4
 quescense unlimited
 book openings
-something is still wrong
 
-https://lichess.org/wI5Lxq1f#40
+https://lichess.org/laL6zjux#38
 
 ```
 Starting game with depth: 4, count: 20, print_search: true
 Search result: [0, nodes: 0 tot, 0 quies] d2d4: white moves pawn from d2 to d4
 Move path:
-move 1: white moves pawn from d2 to d4 (d2d4 - elapsed: 0.000059s)
+move 1: white moves pawn from d2 to d4 (d2d4 - elapsed: 0.000044s)
  ♜ ♞ ♝ ♛ ♚ ♝ ♞ ♜
  ♟︎ ♟︎ ♟︎ ♟︎ ♟︎ ♟︎ ♟︎ ♟︎
  . . . . . . . .
@@ -20,13 +19,13 @@ move 1: white moves pawn from d2 to d4 (d2d4 - elapsed: 0.000059s)
  ♖ ♘ ♗ ♕ ♔ ♗ ♘ ♖
 
 
-Search result: [-80, nodes: 42936 tot, 42936 quies] d7d6: black moves pawn from d7 to d6
+Search result: [-80, nodes: 46960 tot, 46960 quies] d7d6: black moves pawn from d7 to d6
 Move path:
   • d7d6: black moves pawn from d7 to d6
-  • Ng1f3: white moves knight from g1 to f3
-  • Nb8d7: black moves knight from b8 to d7
   • Nb1c3: white moves knight from b1 to c3
-move 1: black moves pawn from d7 to d6 (d7d6 - elapsed: 0.064031s)
+  • Nb8d7: black moves knight from b8 to d7
+  • Ng1f3: white moves knight from g1 to f3
+move 1: black moves pawn from d7 to d6 (d7d6 - elapsed: 0.139396s)
  ♜ ♞ ♝ ♛ ♚ ♝ ♞ ♜
  ♟︎ ♟︎ ♟︎ . ♟︎ ♟︎ ♟︎ ♟︎
  . . . ♟︎ . . . .
@@ -37,647 +36,652 @@ move 1: black moves pawn from d7 to d6 (d7d6 - elapsed: 0.064031s)
  ♖ ♘ ♗ ♕ ♔ ♗ ♘ ♖
 
 
-Search result: [0, nodes: 0 tot, 0 quies] Ng1f3: white moves knight from g1 to f3
+Search result: [0, nodes: 0 tot, 0 quies] e2e4: white moves pawn from e2 to e4
 Move path:
-move 2: white moves knight from g1 to f3 (Ng1f3 - elapsed: 0.000014s)
+move 2: white moves pawn from e2 to e4 (e2e4 - elapsed: 0.000008s)
  ♜ ♞ ♝ ♛ ♚ ♝ ♞ ♜
  ♟︎ ♟︎ ♟︎ . ♟︎ ♟︎ ♟︎ ♟︎
  . . . ♟︎ . . . .
  . . . . . . . .
- . . . ♙ . . . .
- . . . . . ♘ . .
- ♙ ♙ ♙ . ♙ ♙ ♙ ♙
- ♖ ♘ ♗ ♕ ♔ ♗ . ♖
-
-
-Search result: [0, nodes: 0 tot, 0 quies] e7e6: black moves pawn from e7 to e6
-Move path:
-move 2: black moves pawn from e7 to e6 (e7e6 - elapsed: 0.000005s)
- ♜ ♞ ♝ ♛ ♚ ♝ ♞ ♜
- ♟︎ ♟︎ ♟︎ . . ♟︎ ♟︎ ♟︎
- . . . ♟︎ ♟︎ . . .
+ . . . ♙ ♙ . . .
  . . . . . . . .
- . . . ♙ . . . .
- . . . . . ♘ . .
- ♙ ♙ ♙ . ♙ ♙ ♙ ♙
- ♖ ♘ ♗ ♕ ♔ ♗ . ♖
+ ♙ ♙ ♙ . . ♙ ♙ ♙
+ ♖ ♘ ♗ ♕ ♔ ♗ ♘ ♖
 
 
-Search result: [0, nodes: 0 tot, 0 quies] c2c4: white moves pawn from c2 to c4
+Search result: [-35, nodes: 71105 tot, 71105 quies] Nb8d7: black moves knight from b8 to d7
 Move path:
-move 3: white moves pawn from c2 to c4 (c2c4 - elapsed: 0.000005s)
- ♜ ♞ ♝ ♛ ♚ ♝ ♞ ♜
- ♟︎ ♟︎ ♟︎ . . ♟︎ ♟︎ ♟︎
- . . . ♟︎ ♟︎ . . .
- . . . . . . . .
- . . ♙ ♙ . . . .
- . . . . . ♘ . .
- ♙ ♙ . . ♙ ♙ ♙ ♙
- ♖ ♘ ♗ ♕ ♔ ♗ . ♖
-
-
-Search result: [-40, nodes: 37377 tot, 37377 quies] Nb8c6: black moves knight from b8 to c6
-Move path:
-  • Nb8c6: black moves knight from b8 to c6
+  • Nb8d7: black moves knight from b8 to d7
   • Nb1c3: white moves knight from b1 to c3
-  • Nc6e7: black moves knight from c6 to e7
-  • Bc1e3: white moves bishop from c1 to e3
-move 3: black moves knight from b8 to c6 (Nb8c6 - elapsed: 0.104446s)
+  • Nd7f6: black moves knight from d7 to f6
+  • Ng1f3: white moves knight from g1 to f3
+move 2: black moves knight from b8 to d7 (Nb8d7 - elapsed: 0.447672s)
  ♜ . ♝ ♛ ♚ ♝ ♞ ♜
- ♟︎ ♟︎ ♟︎ . . ♟︎ ♟︎ ♟︎
- . . ♞ ♟︎ ♟︎ . . .
+ ♟︎ ♟︎ ♟︎ ♞ ♟︎ ♟︎ ♟︎ ♟︎
+ . . . ♟︎ . . . .
  . . . . . . . .
- . . ♙ ♙ . . . .
- . . . . . ♘ . .
- ♙ ♙ . . ♙ ♙ ♙ ♙
- ♖ ♘ ♗ ♕ ♔ ♗ . ♖
+ . . . ♙ ♙ . . .
+ . . . . . . . .
+ ♙ ♙ ♙ . . ♙ ♙ ♙
+ ♖ ♘ ♗ ♕ ♔ ♗ ♘ ♖
 
 
-Search result: [30, nodes: 33625 tot, 33625 quies] Nb1c3: white moves knight from b1 to c3
+Search result: [0, nodes: 0 tot, 0 quies] Bf1c4: white moves bishop from f1 to c4
+Move path:
+move 3: white moves bishop from f1 to c4 (Bf1c4 - elapsed: 0.000008s)
+ ♜ . ♝ ♛ ♚ ♝ ♞ ♜
+ ♟︎ ♟︎ ♟︎ ♞ ♟︎ ♟︎ ♟︎ ♟︎
+ . . . ♟︎ . . . .
+ . . . . . . . .
+ . . ♗ ♙ ♙ . . .
+ . . . . . . . .
+ ♙ ♙ ♙ . . ♙ ♙ ♙
+ ♖ ♘ ♗ ♕ ♔ . ♘ ♖
+
+
+Search result: [-5, nodes: 95301 tot, 95301 quies] Nd7f6: black moves knight from d7 to f6
+Move path:
+  • Nd7f6: black moves knight from d7 to f6
+  • Nb1c3: white moves knight from b1 to c3
+  • Bc8e6: black moves bishop from c8 to e6
+  • Qd1e2: white moves queen from d1 to e2
+move 3: black moves knight from d7 to f6 (Nd7f6 - elapsed: 0.648603s)
+ ♜ . ♝ ♛ ♚ ♝ ♞ ♜
+ ♟︎ ♟︎ ♟︎ . ♟︎ ♟︎ ♟︎ ♟︎
+ . . . ♟︎ . ♞ . .
+ . . . . . . . .
+ . . ♗ ♙ ♙ . . .
+ . . . . . . . .
+ ♙ ♙ ♙ . . ♙ ♙ ♙
+ ♖ ♘ ♗ ♕ ♔ . ♘ ♖
+
+
+Search result: [0, nodes: 51612 tot, 51612 quies] Nb1c3: white moves knight from b1 to c3
 Move path:
   • Nb1c3: white moves knight from b1 to c3
-  • Qd8f6: black moves queen from d8 to f6
+  • Bc8e6: black moves bishop from c8 to e6
   • Qd1d3: white moves queen from d1 to d3
-  • Nc6e7: black moves knight from c6 to e7
-move 4: white moves knight from b1 to c3 (Nb1c3 - elapsed: 0.245034s)
- ♜ . ♝ ♛ ♚ ♝ ♞ ♜
- ♟︎ ♟︎ ♟︎ . . ♟︎ ♟︎ ♟︎
- . . ♞ ♟︎ ♟︎ . . .
- . . . . . . . .
- . . ♙ ♙ . . . .
- . . ♘ . . ♘ . .
- ♙ ♙ . . ♙ ♙ ♙ ♙
- ♖ . ♗ ♕ ♔ ♗ . ♖
-
-
-Search result: [-30, nodes: 113435 tot, 113435 quies] Qd8f6: black moves queen from d8 to f6
-Move path:
-  • Qd8f6: black moves queen from d8 to f6
-  • Qd1d3: white moves queen from d1 to d3
-  • Nc6e5: black moves knight from c6 to e5
-  • Nf3xe5: white moves knight from f3 to e5 capturing black knight at e5
-move 4: black moves queen from d8 to f6 (Qd8f6 - elapsed: 1.399070s)
- ♜ . ♝ . ♚ ♝ ♞ ♜
- ♟︎ ♟︎ ♟︎ . . ♟︎ ♟︎ ♟︎
- . . ♞ ♟︎ ♟︎ ♛ . .
- . . . . . . . .
- . . ♙ ♙ . . . .
- . . ♘ . . ♘ . .
- ♙ ♙ . . ♙ ♙ ♙ ♙
- ♖ . ♗ ♕ ♔ ♗ . ♖
-
-
-Search result: [80, nodes: 287679 tot, 287679 quies] Nc3d5: white moves knight from c3 to d5
-Move path:
-  • Nc3d5: white moves knight from c3 to d5
-  • Qf6d8: black moves queen from f6 to d8
-  • Qd1a4: white moves queen from d1 to a4
-  • Bc8d7: black moves bishop from c8 to d7
-move 5: white moves knight from c3 to d5 (Nc3d5 - elapsed: 2.173872s)
- ♜ . ♝ . ♚ ♝ ♞ ♜
- ♟︎ ♟︎ ♟︎ . . ♟︎ ♟︎ ♟︎
- . . ♞ ♟︎ ♟︎ ♛ . .
- . . . ♘ . . . .
- . . ♙ ♙ . . . .
- . . . . . ♘ . .
- ♙ ♙ . . ♙ ♙ ♙ ♙
- ♖ . ♗ ♕ ♔ ♗ . ♖
-
-
-Search result: [-85, nodes: 328500 tot, 328500 quies] Qf6d8: black moves queen from f6 to d8
-Move path:
-  • Qf6d8: black moves queen from f6 to d8
-  • Qd1a4: white moves queen from d1 to a4
-  • Bc8d7: black moves bishop from c8 to d7
-  • Qa4b3: white moves queen from a4 to b3
-move 5: black moves queen from f6 to d8 (Qf6d8 - elapsed: 4.650270s)
- ♜ . ♝ ♛ ♚ ♝ ♞ ♜
- ♟︎ ♟︎ ♟︎ . . ♟︎ ♟︎ ♟︎
- . . ♞ ♟︎ ♟︎ . . .
- . . . ♘ . . . .
- . . ♙ ♙ . . . .
- . . . . . ♘ . .
- ♙ ♙ . . ♙ ♙ ♙ ♙
- ♖ . ♗ ♕ ♔ ♗ . ♖
-
-
-Search result: [75, nodes: 152209 tot, 152209 quies] Qd1b3: white moves queen from d1 to b3
-Move path:
-  • Qd1b3: white moves queen from d1 to b3
-  • Ng8f6: black moves knight from g8 to f6
-  • Bc1g5: white moves bishop from c1 to g5
-  • Nc6a5: black moves knight from c6 to a5
-move 6: white moves queen from d1 to b3 (Qd1b3 - elapsed: 1.587082s)
- ♜ . ♝ ♛ ♚ ♝ ♞ ♜
- ♟︎ ♟︎ ♟︎ . . ♟︎ ♟︎ ♟︎
- . . ♞ ♟︎ ♟︎ . . .
- . . . ♘ . . . .
- . . ♙ ♙ . . . .
- . ♕ . . . ♘ . .
- ♙ ♙ . . ♙ ♙ ♙ ♙
- ♖ . ♗ . ♔ ♗ . ♖
-
-
-Search result: [-80, nodes: 468034 tot, 468034 quies] Ng8f6: black moves knight from g8 to f6
-Move path:
-  • Ng8f6: black moves knight from g8 to f6
-  • Bc1g5: white moves bishop from c1 to g5
-  • Nc6a5: black moves knight from c6 to a5
-  • Qb3d3: white moves queen from b3 to d3
-move 6: black moves knight from g8 to f6 (Ng8f6 - elapsed: 4.216723s)
- ♜ . ♝ ♛ ♚ ♝ . ♜
- ♟︎ ♟︎ ♟︎ . . ♟︎ ♟︎ ♟︎
- . . ♞ ♟︎ ♟︎ ♞ . .
- . . . ♘ . . . .
- . . ♙ ♙ . . . .
- . ♕ . . . ♘ . .
- ♙ ♙ . . ♙ ♙ ♙ ♙
- ♖ . ♗ . ♔ ♗ . ♖
-
-
-Search result: [165, nodes: 429768 tot, 429768 quies] Qb3b5: white moves queen from b3 to b5
-Move path:
-  • Qb3b5: white moves queen from b3 to b5
-  • Bc8d7: black moves bishop from c8 to d7
-  • Nd5xf6: white moves knight from d5 to f6 capturing black knight at f6
-  • Qd8xf6: black moves queen from d8 to f6 capturing white knight at f6
-move 7: white moves queen from b3 to b5 (Qb3b5 - elapsed: 4.190198s)
- ♜ . ♝ ♛ ♚ ♝ . ♜
- ♟︎ ♟︎ ♟︎ . . ♟︎ ♟︎ ♟︎
- . . ♞ ♟︎ ♟︎ ♞ . .
- . ♕ . ♘ . . . .
- . . ♙ ♙ . . . .
- . . . . . ♘ . .
- ♙ ♙ . . ♙ ♙ ♙ ♙
- ♖ . ♗ . ♔ ♗ . ♖
-
-
-Search result: [-165, nodes: 614060 tot, 614060 quies] Bc8d7: black moves bishop from c8 to d7
-Move path:
-  • Bc8d7: black moves bishop from c8 to d7
-  • Nd5xf6: white moves knight from d5 to f6 capturing black knight at f6
-  • Qd8xf6: black moves queen from d8 to f6 capturing white knight at f6
-  • Qb5xb7: white moves queen from b5 to b7 capturing black pawn at b7
-move 7: black moves bishop from c8 to d7 (Bc8d7 - elapsed: 5.012988s)
- ♜ . . ♛ ♚ ♝ . ♜
- ♟︎ ♟︎ ♟︎ ♝ . ♟︎ ♟︎ ♟︎
- . . ♞ ♟︎ ♟︎ ♞ . .
- . ♕ . ♘ . . . .
- . . ♙ ♙ . . . .
- . . . . . ♘ . .
- ♙ ♙ . . ♙ ♙ ♙ ♙
- ♖ . ♗ . ♔ ♗ . ♖
-
-
-Search result: [155, nodes: 2907027 tot, 2907027 quies] Nd5xf6: white moves knight from d5 to f6 capturing black knight at f6
-Move path:
-  • Nd5xf6: white moves knight from d5 to f6 capturing black knight at f6
-  • Qd8xf6: black moves queen from d8 to f6 capturing white knight at f6
-  • Qb5xb7: white moves queen from b5 to b7 capturing black pawn at b7
   • Ra8c8: black moves rook from a8 to c8
-move 8: white moves knight from d5 to f6 capturing black knight at f6 (Nd5xf6 - elapsed: 30.311859s)
- ♜ . . ♛ ♚ ♝ . ♜
- ♟︎ ♟︎ ♟︎ ♝ . ♟︎ ♟︎ ♟︎
- . . ♞ ♟︎ ♟︎ ♘ . .
- . ♕ . . . . . .
- . . ♙ ♙ . . . .
- . . . . . ♘ . .
- ♙ ♙ . . ♙ ♙ ♙ ♙
- ♖ . ♗ . ♔ ♗ . ♖
+move 4: white moves knight from b1 to c3 (Nb1c3 - elapsed: 0.462102s)
+ ♜ . ♝ ♛ ♚ ♝ ♞ ♜
+ ♟︎ ♟︎ ♟︎ . ♟︎ ♟︎ ♟︎ ♟︎
+ . . . ♟︎ . ♞ . .
+ . . . . . . . .
+ . . ♗ ♙ ♙ . . .
+ . . ♘ . . . . .
+ ♙ ♙ ♙ . . ♙ ♙ ♙
+ ♖ . ♗ ♕ ♔ . ♘ ♖
 
 
-Search result: [-40, nodes: 192318 tot, 192318 quies] Qd8xf6: black moves queen from d8 to f6 capturing white knight at f6
+Search result: [-45, nodes: 549867 tot, 549867 quies] Bc8e6: black moves bishop from c8 to e6
 Move path:
-  • Qd8xf6: black moves queen from d8 to f6 capturing white knight at f6
-  • Qb5d5: white moves queen from b5 to d5
-  • Nc6d8: black moves knight from c6 to d8
-  • Bc1e3: white moves bishop from c1 to e3
-move 8: black moves queen from d8 to f6 capturing white knight at f6 (Qd8xf6 - elapsed: 2.499979s)
- ♜ . . . ♚ ♝ . ♜
- ♟︎ ♟︎ ♟︎ ♝ . ♟︎ ♟︎ ♟︎
- . . ♞ ♟︎ ♟︎ ♛ . .
- . ♕ . . . . . .
- . . ♙ ♙ . . . .
- . . . . . ♘ . .
- ♙ ♙ . . ♙ ♙ ♙ ♙
- ♖ . ♗ . ♔ ♗ . ♖
+  • Bc8e6: black moves bishop from c8 to e6
+  • d4d5: white moves pawn from d4 to d5
+  • Be6d7: black moves bishop from e6 to d7
+  • Ng1f3: white moves knight from g1 to f3
+move 4: black moves bishop from c8 to e6 (Bc8e6 - elapsed: 5.262217s)
+ ♜ . . ♛ ♚ ♝ ♞ ♜
+ ♟︎ ♟︎ ♟︎ . ♟︎ ♟︎ ♟︎ ♟︎
+ . . . ♟︎ ♝ ♞ . .
+ . . . . . . . .
+ . . ♗ ♙ ♙ . . .
+ . . ♘ . . . . .
+ ♙ ♙ ♙ . . ♙ ♙ ♙
+ ♖ . ♗ ♕ ♔ . ♘ ♖
 
 
-Search result: [70, nodes: 922330 tot, 922330 quies] Qb5d5: white moves queen from b5 to d5
+Search result: [45, nodes: 217500 tot, 217500 quies] Bc4d3: white moves bishop from c4 to d3
 Move path:
-  • Qb5d5: white moves queen from b5 to d5
-  • Ra8c8: black moves rook from a8 to c8
-  • Bc1g5: white moves bishop from c1 to g5
-  • Qf6g6: black moves queen from f6 to g6
-move 9: white moves queen from b5 to d5 (Qb5d5 - elapsed: 8.778316s)
- ♜ . . . ♚ ♝ . ♜
- ♟︎ ♟︎ ♟︎ ♝ . ♟︎ ♟︎ ♟︎
- . . ♞ ♟︎ ♟︎ ♛ . .
- . . . ♕ . . . .
- . . ♙ ♙ . . . .
- . . . . . ♘ . .
- ♙ ♙ . . ♙ ♙ ♙ ♙
- ♖ . ♗ . ♔ ♗ . ♖
+  • Bc4d3: white moves bishop from c4 to d3
+  • Ra8b8: black moves rook from a8 to b8
+  • Ng1f3: white moves knight from g1 to f3
+  • Rb8c8: black moves rook from b8 to c8
+move 5: white moves bishop from c4 to d3 (Bc4d3 - elapsed: 1.981095s)
+ ♜ . . ♛ ♚ ♝ ♞ ♜
+ ♟︎ ♟︎ ♟︎ . ♟︎ ♟︎ ♟︎ ♟︎
+ . . . ♟︎ ♝ ♞ . .
+ . . . . . . . .
+ . . . ♙ ♙ . . .
+ . . ♘ ♗ . . . .
+ ♙ ♙ ♙ . . ♙ ♙ ♙
+ ♖ . ♗ ♕ ♔ . ♘ ♖
 
 
-Search result: [-80, nodes: 1080121 tot, 1080121 quies] Ra8b8: black moves rook from a8 to b8
+Search result: [-65, nodes: 1224417 tot, 1224417 quies] Ra8b8: black moves rook from a8 to b8
 Move path:
   • Ra8b8: black moves rook from a8 to b8
-  • Bc1g5: white moves bishop from c1 to g5
-  • Nc6e7: black moves knight from c6 to e7
-  • Bg5xf6: white moves bishop from g5 to f6 capturing black queen at f6
-move 9: black moves rook from a8 to b8 (Ra8b8 - elapsed: 14.208667s)
- . ♜ . . ♚ ♝ . ♜
- ♟︎ ♟︎ ♟︎ ♝ . ♟︎ ♟︎ ♟︎
- . . ♞ ♟︎ ♟︎ ♛ . .
- . . . ♕ . . . .
- . . ♙ ♙ . . . .
- . . . . . ♘ . .
- ♙ ♙ . . ♙ ♙ ♙ ♙
- ♖ . ♗ . ♔ ♗ . ♖
-
-
-Search result: [70, nodes: 775172 tot, 775172 quies] Bc1g5: white moves bishop from c1 to g5
-Move path:
-  • Bc1g5: white moves bishop from c1 to g5
-  • Qf6g6: black moves queen from f6 to g6
-  • Qd5c5: white moves queen from d5 to c5
+  • Ng1f3: white moves knight from g1 to f3
   • Rb8c8: black moves rook from b8 to c8
-move 10: white moves bishop from c1 to g5 (Bc1g5 - elapsed: 9.621250s)
- . ♜ . . ♚ ♝ . ♜
- ♟︎ ♟︎ ♟︎ ♝ . ♟︎ ♟︎ ♟︎
- . . ♞ ♟︎ ♟︎ ♛ . .
- . . . ♕ . . ♗ .
- . . ♙ ♙ . . . .
- . . . . . ♘ . .
- ♙ ♙ . . ♙ ♙ ♙ ♙
- ♖ . . . ♔ ♗ . ♖
-
-
-Search result: [-70, nodes: 355705 tot, 355705 quies] Qf6g6: black moves queen from f6 to g6
-Move path:
-  • Qf6g6: black moves queen from f6 to g6
-  • Bg5f4: white moves bishop from g5 to f4
-  • Nc6b4: black moves knight from c6 to b4
-  • Nf3e5: white moves knight from f3 to e5
-move 10: black moves queen from f6 to g6 (Qf6g6 - elapsed: 4.847615s)
- . ♜ . . ♚ ♝ . ♜
- ♟︎ ♟︎ ♟︎ ♝ . ♟︎ ♟︎ ♟︎
- . . ♞ ♟︎ ♟︎ . ♛ .
- . . . ♕ . . ♗ .
- . . ♙ ♙ . . . .
- . . . . . ♘ . .
- ♙ ♙ . . ♙ ♙ ♙ ♙
- ♖ . . . ♔ ♗ . ♖
-
-
-Search result: [70, nodes: 926649 tot, 926649 quies] Bg5f4: white moves bishop from g5 to f4
-Move path:
-  • Bg5f4: white moves bishop from g5 to f4
-  • Nc6b4: black moves knight from c6 to b4
-  • Nf3e5: white moves knight from f3 to e5
-  • Nb4xd5: black moves knight from b4 to d5 capturing white queen at d5
-move 11: white moves bishop from g5 to f4 (Bg5f4 - elapsed: 10.938883s)
- . ♜ . . ♚ ♝ . ♜
- ♟︎ ♟︎ ♟︎ ♝ . ♟︎ ♟︎ ♟︎
- . . ♞ ♟︎ ♟︎ . ♛ .
- . . . ♕ . . . .
- . . ♙ ♙ . ♗ . .
- . . . . . ♘ . .
- ♙ ♙ . . ♙ ♙ ♙ ♙
- ♖ . . . ♔ ♗ . ♖
-
-
-Search result: [70, nodes: 2526112 tot, 2526112 quies] Nc6b4: black moves knight from c6 to b4
-Move path:
-  • Nc6b4: black moves knight from c6 to b4
-  • Nf3e5: white moves knight from f3 to e5
-  • Qg6c2: black moves queen from g6 to c2
-  • Qd5f3: white moves queen from d5 to f3
-move 11: black moves knight from c6 to b4 (Nc6b4 - elapsed: 27.385300s)
- . ♜ . . ♚ ♝ . ♜
- ♟︎ ♟︎ ♟︎ ♝ . ♟︎ ♟︎ ♟︎
- . . . ♟︎ ♟︎ . ♛ .
- . . . ♕ . . . .
- . ♞ ♙ ♙ . ♗ . .
- . . . . . ♘ . .
- ♙ ♙ . . ♙ ♙ ♙ ♙
- ♖ . . . ♔ ♗ . ♖
-
-
-Search result: [-70, nodes: 2540690 tot, 2540690 quies] Nf3e5: white moves knight from f3 to e5
-Move path:
-  • Nf3e5: white moves knight from f3 to e5
-  • Qg6c2: black moves queen from g6 to c2
-  • Qd5f3: white moves queen from d5 to f3
-  • Qc2xb2: black moves queen from c2 to b2 capturing white pawn at b2
-move 12: white moves knight from f3 to e5 (Nf3e5 - elapsed: 30.057384s)
- . ♜ . . ♚ ♝ . ♜
- ♟︎ ♟︎ ♟︎ ♝ . ♟︎ ♟︎ ♟︎
- . . . ♟︎ ♟︎ . ♛ .
- . . . ♕ ♘ . . .
- . ♞ ♙ ♙ . ♗ . .
+  • Bc1e3: white moves bishop from c1 to e3
+move 5: black moves rook from a8 to b8 (Ra8b8 - elapsed: 9.767788s)
+ . ♜ . ♛ ♚ ♝ ♞ ♜
+ ♟︎ ♟︎ ♟︎ . ♟︎ ♟︎ ♟︎ ♟︎
+ . . . ♟︎ ♝ ♞ . .
  . . . . . . . .
- ♙ ♙ . . ♙ ♙ ♙ ♙
- ♖ . . . ♔ ♗ . ♖
+ . . . ♙ ♙ . . .
+ . . ♘ ♗ . . . .
+ ♙ ♙ ♙ . . ♙ ♙ ♙
+ ♖ . ♗ ♕ ♔ . ♘ ♖
 
 
-Search result: [105, nodes: 81068 tot, 81068 quies] Qg6f5: black moves queen from g6 to f5
+Search result: [65, nodes: 70545 tot, 70545 quies] Bc1e3: white moves bishop from c1 to e3
 Move path:
-  • Qg6f5: black moves queen from g6 to f5
-  • Qd5c5: white moves queen from d5 to c5
-  • Nb4c2: black moves knight from b4 to c2
-  • Ke1d1: white moves king from e1 to d1
-move 12: black moves queen from g6 to f5 (Qg6f5 - elapsed: 0.674615s)
- . ♜ . . ♚ ♝ . ♜
- ♟︎ ♟︎ ♟︎ ♝ . ♟︎ ♟︎ ♟︎
- . . . ♟︎ ♟︎ . . .
- . . . ♕ ♘ ♛ . .
- . ♞ ♙ ♙ . ♗ . .
- . . . . . . . .
- ♙ ♙ . . ♙ ♙ ♙ ♙
- ♖ . . . ♔ ♗ . ♖
-
-
-Search result: [-105, nodes: 1986602 tot, 1986602 quies] Qd5c5: white moves queen from d5 to c5
-Move path:
-  • Qd5c5: white moves queen from d5 to c5
-  • Nb4c2: black moves knight from b4 to c2
-  • Ke1d1: white moves king from e1 to d1
-  • Nc2xa1: black moves knight from c2 to a1 capturing white rook at a1
-move 13: white moves queen from d5 to c5 (Qd5c5 - elapsed: 18.759537s)
- . ♜ . . ♚ ♝ . ♜
- ♟︎ ♟︎ ♟︎ ♝ . ♟︎ ♟︎ ♟︎
- . . . ♟︎ ♟︎ . . .
- . . ♕ . ♘ ♛ . .
- . ♞ ♙ ♙ . ♗ . .
- . . . . . . . .
- ♙ ♙ . . ♙ ♙ ♙ ♙
- ♖ . . . ♔ ♗ . ♖
-
-
-Search result: [105, nodes: 8651042 tot, 8651042 quies] Nb4c2: black moves knight from b4 to c2
-Move path:
-  • Nb4c2: black moves knight from b4 to c2
-  • Ke1d1: white moves king from e1 to d1
-  • Nc2xa1: black moves knight from c2 to a1 capturing white rook at a1
-  • Ne5xd7: white moves knight from e5 to d7 capturing black bishop at d7
-move 13: black moves knight from b4 to c2 (Nb4c2 - elapsed: 81.575859s)
- . ♜ . . ♚ ♝ . ♜
- ♟︎ ♟︎ ♟︎ ♝ . ♟︎ ♟︎ ♟︎
- . . . ♟︎ ♟︎ . . .
- . . ♕ . ♘ ♛ . .
- . . ♙ ♙ . ♗ . .
- . . . . . . . .
- ♙ ♙ ♞ . ♙ ♙ ♙ ♙
- ♖ . . . ♔ ♗ . ♖
-
-
-Search result: [-100, nodes: 7601 tot, 7601 quies] Ke1d1: white moves king from e1 to d1
-Move path:
-  • Ke1d1: white moves king from e1 to d1
-  • Nc2xa1: black moves knight from c2 to a1 capturing white rook at a1
-  • Ne5xd7: white moves knight from e5 to d7 capturing black bishop at d7
-  • Qf5c2: black moves queen from f5 to c2
-move 14: white moves king from e1 to d1 (Ke1d1 - elapsed: 0.049986s)
- . ♜ . . ♚ ♝ . ♜
- ♟︎ ♟︎ ♟︎ ♝ . ♟︎ ♟︎ ♟︎
- . . . ♟︎ ♟︎ . . .
- . . ♕ . ♘ ♛ . .
- . . ♙ ♙ . ♗ . .
- . . . . . . . .
- ♙ ♙ ♞ . ♙ ♙ ♙ ♙
- ♖ . . ♔ . ♗ . ♖
-
-
-Search result: [265, nodes: 122125 tot, 122125 quies] Nc2xa1: black moves knight from c2 to a1 capturing white rook at a1
-Move path:
-  • Nc2xa1: black moves knight from c2 to a1 capturing white rook at a1
-  • Qc5xc7: white moves queen from c5 to c7 capturing black pawn at c7
-  • Rb8d8: black moves rook from b8 to d8
-  • Ne5xd7: white moves knight from e5 to d7 capturing black bishop at d7
-move 14: black moves knight from c2 to a1 capturing white rook at a1 (Nc2xa1 - elapsed: 0.968674s)
- . ♜ . . ♚ ♝ . ♜
- ♟︎ ♟︎ ♟︎ ♝ . ♟︎ ♟︎ ♟︎
- . . . ♟︎ ♟︎ . . .
- . . ♕ . ♘ ♛ . .
- . . ♙ ♙ . ♗ . .
- . . . . . . . .
- ♙ ♙ . . ♙ ♙ ♙ ♙
- ♞ . . ♔ . ♗ . ♖
-
-
-Search result: [-270, nodes: 2480231 tot, 2480231 quies] Qc5xc7: white moves queen from c5 to c7 capturing black pawn at c7
-Move path:
-  • Qc5xc7: white moves queen from c5 to c7 capturing black pawn at c7
-  • Bd7a4: black moves bishop from d7 to a4
-  • Kd1e1: white moves king from d1 to e1
-  • Na1c2: black moves knight from a1 to c2
-move 15: white moves queen from c5 to c7 capturing black pawn at c7 (Qc5xc7 - elapsed: 24.142759s)
- . ♜ . . ♚ ♝ . ♜
- ♟︎ ♟︎ ♕ ♝ . ♟︎ ♟︎ ♟︎
- . . . ♟︎ ♟︎ . . .
- . . . . ♘ ♛ . .
- . . ♙ ♙ . ♗ . .
- . . . . . . . .
- ♙ ♙ . . ♙ ♙ ♙ ♙
- ♞ . . ♔ . ♗ . ♖
-
-
-Search result: [400, nodes: 243357 tot, 243357 quies] Qf5c2: black moves queen from f5 to c2
-Move path:
-  • Qf5c2: black moves queen from f5 to c2
-  • Kd1e1: white moves king from d1 to e1
-  • Qc2b1: black moves queen from c2 to b1
-  • Ke1d2: white moves king from e1 to d2
-move 15: black moves queen from f5 to c2 (Qf5c2 - elapsed: 1.231371s)
- . ♜ . . ♚ ♝ . ♜
- ♟︎ ♟︎ ♕ ♝ . ♟︎ ♟︎ ♟︎
- . . . ♟︎ ♟︎ . . .
- . . . . ♘ . . .
- . . ♙ ♙ . ♗ . .
- . . . . . . . .
- ♙ ♙ ♛ . ♙ ♙ ♙ ♙
- ♞ . . ♔ . ♗ . ♖
-
-
-Search result: [-400, nodes: 165759 tot, 165759 quies] Kd1e1: white moves king from d1 to e1
-Move path:
-  • Kd1e1: white moves king from d1 to e1
-  • Qc2b1: black moves queen from c2 to b1
-  • Ke1d2: white moves king from e1 to d2
-  • Qb1xb2: black moves queen from b1 to b2 capturing white pawn at b2
-move 16: white moves king from d1 to e1 (Kd1e1 - elapsed: 1.644570s)
- . ♜ . . ♚ ♝ . ♜
- ♟︎ ♟︎ ♕ ♝ . ♟︎ ♟︎ ♟︎
- . . . ♟︎ ♟︎ . . .
- . . . . ♘ . . .
- . . ♙ ♙ . ♗ . .
- . . . . . . . .
- ♙ ♙ ♛ . ♙ ♙ ♙ ♙
- ♞ . . . ♔ ♗ . ♖
-
-
-Search result: [400, nodes: 786906 tot, 786906 quies] Qc2b1: black moves queen from c2 to b1
-Move path:
-  • Qc2b1: black moves queen from c2 to b1
-  • Ke1d2: white moves king from e1 to d2
-  • Qb1xb2: black moves queen from b1 to b2 capturing white pawn at b2
-  • Kd2e1: white moves king from d2 to e1
-move 16: black moves queen from c2 to b1 (Qc2b1 - elapsed: 6.145067s)
- . ♜ . . ♚ ♝ . ♜
- ♟︎ ♟︎ ♕ ♝ . ♟︎ ♟︎ ♟︎
- . . . ♟︎ ♟︎ . . .
- . . . . ♘ . . .
- . . ♙ ♙ . ♗ . .
- . . . . . . . .
- ♙ ♙ . . ♙ ♙ ♙ ♙
- ♞ ♛ . . ♔ ♗ . ♖
-
-
-Search result: [-405, nodes: 202463 tot, 202463 quies] Ke1d2: white moves king from e1 to d2
-Move path:
-  • Ke1d2: white moves king from e1 to d2
-  • Qb1xb2: black moves queen from b1 to b2 capturing white pawn at b2
-  • Kd2d3: white moves king from d2 to d3
-  • Qb2b3: black moves queen from b2 to b3
-move 17: white moves king from e1 to d2 (Ke1d2 - elapsed: 2.460787s)
- . ♜ . . ♚ ♝ . ♜
- ♟︎ ♟︎ ♕ ♝ . ♟︎ ♟︎ ♟︎
- . . . ♟︎ ♟︎ . . .
- . . . . ♘ . . .
- . . ♙ ♙ . ♗ . .
- . . . . . . . .
- ♙ ♙ . ♔ ♙ ♙ ♙ ♙
- ♞ ♛ . . . ♗ . ♖
-
-
-Search result: [405, nodes: 649471 tot, 649471 quies] Qb1xb2: black moves queen from b1 to b2 capturing white pawn at b2
-Move path:
-  • Qb1xb2: black moves queen from b1 to b2 capturing white pawn at b2
-  • Kd2d3: white moves king from d2 to d3
-  • Qb2b3: black moves queen from b2 to b3
-  • Kd3e4: white moves king from d3 to e4
-move 17: black moves queen from b1 to b2 capturing white pawn at b2 (Qb1xb2 - elapsed: 5.169330s)
- . ♜ . . ♚ ♝ . ♜
- ♟︎ ♟︎ ♕ ♝ . ♟︎ ♟︎ ♟︎
- . . . ♟︎ ♟︎ . . .
- . . . . ♘ . . .
- . . ♙ ♙ . ♗ . .
- . . . . . . . .
- ♙ ♛ . ♔ ♙ ♙ ♙ ♙
- ♞ . . . . ♗ . ♖
-
-
-Search result: [-425, nodes: 368446 tot, 368446 quies] Kd2e3: white moves king from d2 to e3
-Move path:
-  • Kd2e3: white moves king from d2 to e3
-  • Na1c2: black moves knight from a1 to c2
-  • Ke3d3: white moves king from e3 to d3
-  • Qb2b3: black moves queen from b2 to b3
-move 18: white moves king from d2 to e3 (Kd2e3 - elapsed: 4.017115s)
- . ♜ . . ♚ ♝ . ♜
- ♟︎ ♟︎ ♕ ♝ . ♟︎ ♟︎ ♟︎
- . . . ♟︎ ♟︎ . . .
- . . . . ♘ . . .
- . . ♙ ♙ . ♗ . .
- . . . . ♔ . . .
- ♙ ♛ . . ♙ ♙ ♙ ♙
- ♞ . . . . ♗ . ♖
-
-
-Search result: [550, nodes: 334644 tot, 334644 quies] Qb2c3: black moves queen from b2 to c3
-Move path:
-  • Qb2c3: black moves queen from b2 to c3
-  • Ne5d3: white moves knight from e5 to d3
-  • Na1c2: black moves knight from a1 to c2
-  • Ke3e4: white moves king from e3 to e4
-move 18: black moves queen from b2 to c3 (Qb2c3 - elapsed: 2.084141s)
- . ♜ . . ♚ ♝ . ♜
- ♟︎ ♟︎ ♕ ♝ . ♟︎ ♟︎ ♟︎
- . . . ♟︎ ♟︎ . . .
- . . . . ♘ . . .
- . . ♙ ♙ . ♗ . .
- . . ♛ . ♔ . . .
- ♙ . . . ♙ ♙ ♙ ♙
- ♞ . . . . ♗ . ♖
-
-
-Search result: [-550, nodes: 68058 tot, 68058 quies] Ne5d3: white moves knight from e5 to d3
-Move path:
-  • Ne5d3: white moves knight from e5 to d3
-  • Na1c2: black moves knight from a1 to c2
-  • Ke3e4: white moves king from e3 to e4
-  • Qc3xd4: black moves queen from c3 to d4 capturing white pawn at d4
-move 19: white moves knight from e5 to d3 (Ne5d3 - elapsed: 1.177020s)
- . ♜ . . ♚ ♝ . ♜
- ♟︎ ♟︎ ♕ ♝ . ♟︎ ♟︎ ♟︎
- . . . ♟︎ ♟︎ . . .
- . . . . . . . .
- . . ♙ ♙ . ♗ . .
- . . ♛ ♘ ♔ . . .
- ♙ . . . ♙ ♙ ♙ ♙
- ♞ . . . . ♗ . ♖
-
-
-Search result: [740, nodes: 406624 tot, 406624 quies] Na1c2: black moves knight from a1 to c2
-Move path:
-  • Na1c2: black moves knight from a1 to c2
-  • Ke3f3: white moves king from e3 to f3
-  • Qc3xd3: black moves queen from c3 to d3 capturing white knight at d3
-  • Kf3g4: white moves king from f3 to g4
-move 19: black moves knight from a1 to c2 (Na1c2 - elapsed: 6.163816s)
- . ♜ . . ♚ ♝ . ♜
- ♟︎ ♟︎ ♕ ♝ . ♟︎ ♟︎ ♟︎
- . . . ♟︎ ♟︎ . . .
- . . . . . . . .
- . . ♙ ♙ . ♗ . .
- . . ♛ ♘ ♔ . . .
- ♙ . ♞ . ♙ ♙ ♙ ♙
- . . . . . ♗ . ♖
-
-
-Search result: [-750, nodes: 64844 tot, 64844 quies] Ke3f3: white moves king from e3 to f3
-Move path:
-  • Ke3f3: white moves king from e3 to f3
-  • Qc3xd3: black moves queen from c3 to d3 capturing white knight at d3
-  • Kf3g4: white moves king from f3 to g4
-  • Qd3f5: black moves queen from d3 to f5
-move 20: white moves king from e3 to f3 (Ke3f3 - elapsed: 0.920578s)
- . ♜ . . ♚ ♝ . ♜
- ♟︎ ♟︎ ♕ ♝ . ♟︎ ♟︎ ♟︎
- . . . ♟︎ ♟︎ . . .
- . . . . . . . .
- . . ♙ ♙ . ♗ . .
- . . ♛ ♘ . ♔ . .
- ♙ . ♞ . ♙ ♙ ♙ ♙
- . . . . . ♗ . ♖
-
-
-Search result: [870, nodes: 1377197 tot, 1377197 quies] Rb8c8: black moves rook from b8 to c8
-Move path:
+  • Bc1e3: white moves bishop from c1 to e3
+  • Qd8d7: black moves queen from d8 to d7
+  • Ng1f3: white moves knight from g1 to f3
   • Rb8c8: black moves rook from b8 to c8
-  • Qc7b6: white moves queen from c7 to b6
-  • Qc3xd3: black moves queen from c3 to d3 capturing white knight at d3
-  • Kf3g4: white moves king from f3 to g4
-move 20: black moves rook from b8 to c8 (Rb8c8 - elapsed: 22.847445s)
- . . ♜ . ♚ ♝ . ♜
- ♟︎ ♟︎ ♕ ♝ . ♟︎ ♟︎ ♟︎
- . . . ♟︎ ♟︎ . . .
+move 6: white moves bishop from c1 to e3 (Bc1e3 - elapsed: 0.728127s)
+ . ♜ . ♛ ♚ ♝ ♞ ♜
+ ♟︎ ♟︎ ♟︎ . ♟︎ ♟︎ ♟︎ ♟︎
+ . . . ♟︎ ♝ ♞ . .
  . . . . . . . .
- . . ♙ ♙ . ♗ . .
- . . ♛ ♘ . ♔ . .
- ♙ . ♞ . ♙ ♙ ♙ ♙
- . . . . . ♗ . ♖
+ . . . ♙ ♙ . . .
+ . . ♘ ♗ ♗ . . .
+ ♙ ♙ ♙ . . ♙ ♙ ♙
+ ♖ . . ♕ ♔ . ♘ ♖
+
+
+Search result: [-65, nodes: 948593 tot, 948593 quies] Nf6g4: black moves knight from f6 to g4
+Move path:
+  • Nf6g4: black moves knight from f6 to g4
+  • Be3f4: white moves bishop from e3 to f4
+  • Ng4f6: black moves knight from g4 to f6
+  • Ng1f3: white moves knight from g1 to f3
+move 6: black moves knight from f6 to g4 (Nf6g4 - elapsed: 6.887642s)
+ . ♜ . ♛ ♚ ♝ ♞ ♜
+ ♟︎ ♟︎ ♟︎ . ♟︎ ♟︎ ♟︎ ♟︎
+ . . . ♟︎ ♝ . . .
+ . . . . . . . .
+ . . . ♙ ♙ . ♞ .
+ . . ♘ ♗ ♗ . . .
+ ♙ ♙ ♙ . . ♙ ♙ ♙
+ ♖ . . ♕ ♔ . ♘ ♖
+
+
+Search result: [60, nodes: 67954 tot, 67954 quies] Be3f4: white moves bishop from e3 to f4
+Move path:
+  • Be3f4: white moves bishop from e3 to f4
+  • Ng4f6: black moves knight from g4 to f6
+  • Ng1f3: white moves knight from g1 to f3
+  • Rb8c8: black moves rook from b8 to c8
+move 7: white moves bishop from e3 to f4 (Be3f4 - elapsed: 0.685671s)
+ . ♜ . ♛ ♚ ♝ ♞ ♜
+ ♟︎ ♟︎ ♟︎ . ♟︎ ♟︎ ♟︎ ♟︎
+ . . . ♟︎ ♝ . . .
+ . . . . . . . .
+ . . . ♙ ♙ ♗ ♞ .
+ . . ♘ ♗ . . . .
+ ♙ ♙ ♙ . . ♙ ♙ ♙
+ ♖ . . ♕ ♔ . ♘ ♖
+
+
+Search result: [-65, nodes: 1744804 tot, 1744804 quies] Ng4f6: black moves knight from g4 to f6
+Move path:
+  • Ng4f6: black moves knight from g4 to f6
+  • Qd1e2: white moves queen from d1 to e2
+  • Rb8c8: black moves rook from b8 to c8
+  • Ng1f3: white moves knight from g1 to f3
+move 7: black moves knight from g4 to f6 (Ng4f6 - elapsed: 12.640814s)
+ . ♜ . ♛ ♚ ♝ ♞ ♜
+ ♟︎ ♟︎ ♟︎ . ♟︎ ♟︎ ♟︎ ♟︎
+ . . . ♟︎ ♝ ♞ . .
+ . . . . . . . .
+ . . . ♙ ♙ ♗ . .
+ . . ♘ ♗ . . . .
+ ♙ ♙ ♙ . . ♙ ♙ ♙
+ ♖ . . ♕ ♔ . ♘ ♖
+
+
+Search result: [65, nodes: 151353 tot, 151353 quies] Qd1e2: white moves queen from d1 to e2
+Move path:
+  • Qd1e2: white moves queen from d1 to e2
+  • Qd8d7: black moves queen from d8 to d7
+  • Ng1f3: white moves knight from g1 to f3
+  • Rb8c8: black moves rook from b8 to c8
+move 8: white moves queen from d1 to e2 (Qd1e2 - elapsed: 1.492137s)
+ . ♜ . ♛ ♚ ♝ ♞ ♜
+ ♟︎ ♟︎ ♟︎ . ♟︎ ♟︎ ♟︎ ♟︎
+ . . . ♟︎ ♝ ♞ . .
+ . . . . . . . .
+ . . . ♙ ♙ ♗ . .
+ . . ♘ ♗ . . . .
+ ♙ ♙ ♙ . ♕ ♙ ♙ ♙
+ ♖ . . . ♔ . ♘ ♖
+
+
+Search result: [-70, nodes: 3011271 tot, 3011271 quies] Qd8d7: black moves queen from d8 to d7
+Move path:
+  • Qd8d7: black moves queen from d8 to d7
+  • Ng1f3: white moves knight from g1 to f3
+  • Rb8c8: black moves rook from b8 to c8
+  • Bf4e3: white moves bishop from f4 to e3
+move 8: black moves queen from d8 to d7 (Qd8d7 - elapsed: 24.512232s)
+ . ♜ . . ♚ ♝ ♞ ♜
+ ♟︎ ♟︎ ♟︎ ♛ ♟︎ ♟︎ ♟︎ ♟︎
+ . . . ♟︎ ♝ ♞ . .
+ . . . . . . . .
+ . . . ♙ ♙ ♗ . .
+ . . ♘ ♗ . . . .
+ ♙ ♙ ♙ . ♕ ♙ ♙ ♙
+ ♖ . . . ♔ . ♘ ♖
+
+
+Search result: [70, nodes: 429499 tot, 429499 quies] Ng1f3: white moves knight from g1 to f3
+Move path:
+  • Ng1f3: white moves knight from g1 to f3
+  • a7a6: black moves pawn from a7 to a6
+  • Bf4e3: white moves bishop from f4 to e3
+  • Rb8c8: black moves rook from b8 to c8
+move 9: white moves knight from g1 to f3 (Ng1f3 - elapsed: 4.091990s)
+ . ♜ . . ♚ ♝ ♞ ♜
+ ♟︎ ♟︎ ♟︎ ♛ ♟︎ ♟︎ ♟︎ ♟︎
+ . . . ♟︎ ♝ ♞ . .
+ . . . . . . . .
+ . . . ♙ ♙ ♗ . .
+ . . ♘ ♗ . ♘ . .
+ ♙ ♙ ♙ . ♕ ♙ ♙ ♙
+ ♖ . . . ♔ . . ♖
+
+
+Search result: [-75, nodes: 3186052 tot, 3186052 quies] Ke8d8: black moves king from e8 to d8
+Move path:
+  • Ke8d8: black moves king from e8 to d8
+  • Ra1d1: white moves rook from a1 to d1
+  • Rb8c8: black moves rook from b8 to c8
+  • Rd1d2: white moves rook from d1 to d2
+move 9: black moves king from e8 to d8 (Ke8d8 - elapsed: 25.676197s)
+ . ♜ . ♚ . ♝ ♞ ♜
+ ♟︎ ♟︎ ♟︎ ♛ ♟︎ ♟︎ ♟︎ ♟︎
+ . . . ♟︎ ♝ ♞ . .
+ . . . . . . . .
+ . . . ♙ ♙ ♗ . .
+ . . ♘ ♗ . ♘ . .
+ ♙ ♙ ♙ . ♕ ♙ ♙ ♙
+ ♖ . . . ♔ . . ♖
+
+
+Search result: [95, nodes: 710756 tot, 710756 quies] e4e5: white moves pawn from e4 to e5
+Move path:
+  • e4e5: white moves pawn from e4 to e5
+  • d6xe5: black moves pawn from d6 to e5 capturing white pawn at e5
+  • Bd3b5: white moves bishop from d3 to b5
+  • Qd7c8: black moves queen from d7 to c8
+move 10: white moves pawn from e4 to e5 (e4e5 - elapsed: 5.942694s)
+ . ♜ . ♚ . ♝ ♞ ♜
+ ♟︎ ♟︎ ♟︎ ♛ ♟︎ ♟︎ ♟︎ ♟︎
+ . . . ♟︎ ♝ ♞ . .
+ . . . . ♙ . . .
+ . . . ♙ . ♗ . .
+ . . ♘ ♗ . ♘ . .
+ ♙ ♙ ♙ . ♕ ♙ ♙ ♙
+ ♖ . . . ♔ . . ♖
+
+
+Search result: [-95, nodes: 5817126 tot, 5817126 quies] Nf6h5: black moves knight from f6 to h5
+Move path:
+  • Nf6h5: black moves knight from f6 to h5
+  • Bf4e3: white moves bishop from f4 to e3
+  • Be6f5: black moves bishop from e6 to f5
+  • e5xd6: white moves pawn from e5 to d6 capturing black pawn at d6
+move 10: black moves knight from f6 to h5 (Nf6h5 - elapsed: 48.158859s)
+ . ♜ . ♚ . ♝ ♞ ♜
+ ♟︎ ♟︎ ♟︎ ♛ ♟︎ ♟︎ ♟︎ ♟︎
+ . . . ♟︎ ♝ . . .
+ . . . . ♙ . . ♞
+ . . . ♙ . ♗ . .
+ . . ♘ ♗ . ♘ . .
+ ♙ ♙ ♙ . ♕ ♙ ♙ ♙
+ ♖ . . . ♔ . . ♖
+
+
+Search result: [95, nodes: 3591202 tot, 3591202 quies] Bf4e3: white moves bishop from f4 to e3
+Move path:
+  • Bf4e3: white moves bishop from f4 to e3
+  • Be6f5: black moves bishop from e6 to f5
+  • Bd3c4: white moves bishop from d3 to c4
+  • e7e6: black moves pawn from e7 to e6
+move 11: white moves bishop from f4 to e3 (Bf4e3 - elapsed: 31.123728s)
+ . ♜ . ♚ . ♝ ♞ ♜
+ ♟︎ ♟︎ ♟︎ ♛ ♟︎ ♟︎ ♟︎ ♟︎
+ . . . ♟︎ ♝ . . .
+ . . . . ♙ . . ♞
+ . . . ♙ . . . .
+ . . ♘ ♗ ♗ ♘ . .
+ ♙ ♙ ♙ . ♕ ♙ ♙ ♙
+ ♖ . . . ♔ . . ♖
+
+
+Search result: [-95, nodes: 5469478 tot, 5469478 quies] Be6f5: black moves bishop from e6 to f5
+Move path:
+  • Be6f5: black moves bishop from e6 to f5
+  • Bd3c4: white moves bishop from d3 to c4
+  • e7e6: black moves pawn from e7 to e6
+  • e5xd6: white moves pawn from e5 to d6 capturing black pawn at d6
+move 11: black moves bishop from e6 to f5 (Be6f5 - elapsed: 43.125542s)
+ . ♜ . ♚ . ♝ ♞ ♜
+ ♟︎ ♟︎ ♟︎ ♛ ♟︎ ♟︎ ♟︎ ♟︎
+ . . . ♟︎ . . . .
+ . . . . ♙ ♝ . ♞
+ . . . ♙ . . . .
+ . . ♘ ♗ ♗ ♘ . .
+ ♙ ♙ ♙ . ♕ ♙ ♙ ♙
+ ♖ . . . ♔ . . ♖
+
+
+Search result: [315, nodes: 10814791 tot, 10814791 quies] Bd3xf5: white moves bishop from d3 to f5 capturing black bishop at f5
+Move path:
+  • Bd3xf5: white moves bishop from d3 to f5 capturing black bishop at f5
+  • Qd7xf5: black moves queen from d7 to f5 capturing white bishop at f5
+  • Nf3h4: white moves knight from f3 to h4
+  • Qf5e6: black moves queen from f5 to e6
+move 12: white moves bishop from d3 to f5 capturing black bishop at f5 (Bd3xf5 - elapsed: 105.234741s)
+ . ♜ . ♚ . ♝ ♞ ♜
+ ♟︎ ♟︎ ♟︎ ♛ ♟︎ ♟︎ ♟︎ ♟︎
+ . . . ♟︎ . . . .
+ . . . . ♙ ♗ . ♞
+ . . . ♙ . . . .
+ . . ♘ . ♗ ♘ . .
+ ♙ ♙ ♙ . ♕ ♙ ♙ ♙
+ ♖ . . . ♔ . . ♖
+
+
+Search result: [-315, nodes: 146005 tot, 146005 quies] Qd7xf5: black moves queen from d7 to f5 capturing white bishop at f5
+Move path:
+  • Qd7xf5: black moves queen from d7 to f5 capturing white bishop at f5
+  • Nf3h4: white moves knight from f3 to h4
+  • Qf5e6: black moves queen from f5 to e6
+  • Qe2xh5: white moves queen from e2 to h5 capturing black knight at h5
+move 12: black moves queen from d7 to f5 capturing white bishop at f5 (Qd7xf5 - elapsed: 1.327320s)
+ . ♜ . ♚ . ♝ ♞ ♜
+ ♟︎ ♟︎ ♟︎ . ♟︎ ♟︎ ♟︎ ♟︎
+ . . . ♟︎ . . . .
+ . . . . ♙ ♛ . ♞
+ . . . ♙ . . . .
+ . . ♘ . ♗ ♘ . .
+ ♙ ♙ ♙ . ♕ ♙ ♙ ♙
+ ♖ . . . ♔ . . ♖
+
+
+Search result: [315, nodes: 2397606 tot, 2397606 quies] Nf3h4: white moves knight from f3 to h4
+Move path:
+  • Nf3h4: white moves knight from f3 to h4
+  • Qf5e6: black moves queen from f5 to e6
+  • Qe2xh5: white moves queen from e2 to h5 capturing black knight at h5
+  • g7g6: black moves pawn from g7 to g6
+move 13: white moves knight from f3 to h4 (Nf3h4 - elapsed: 25.509892s)
+ . ♜ . ♚ . ♝ ♞ ♜
+ ♟︎ ♟︎ ♟︎ . ♟︎ ♟︎ ♟︎ ♟︎
+ . . . ♟︎ . . . .
+ . . . . ♙ ♛ . ♞
+ . . . ♙ . . . ♘
+ . . ♘ . ♗ . . .
+ ♙ ♙ ♙ . ♕ ♙ ♙ ♙
+ ♖ . . . ♔ . . ♖
+
+
+Search result: [-325, nodes: 636269 tot, 636269 quies] Qf5e6: black moves queen from f5 to e6
+Move path:
+  • Qf5e6: black moves queen from f5 to e6
+  • Qe2xh5: white moves queen from e2 to h5 capturing black knight at h5
+  • g7g6: black moves pawn from g7 to g6
+  • Qh5f3: white moves queen from h5 to f3
+move 13: black moves queen from f5 to e6 (Qf5e6 - elapsed: 6.611180s)
+ . ♜ . ♚ . ♝ ♞ ♜
+ ♟︎ ♟︎ ♟︎ . ♟︎ ♟︎ ♟︎ ♟︎
+ . . . ♟︎ ♛ . . .
+ . . . . ♙ . . ♞
+ . . . ♙ . . . ♘
+ . . ♘ . ♗ . . .
+ ♙ ♙ ♙ . ♕ ♙ ♙ ♙
+ ♖ . . . ♔ . . ♖
+
+
+Search result: [325, nodes: 4556404 tot, 4556404 quies] Qe2xh5: white moves queen from e2 to h5 capturing black knight at h5
+Move path:
+  • Qe2xh5: white moves queen from e2 to h5 capturing black knight at h5
+  • g7g6: black moves pawn from g7 to g6
+  • Qh5f3: white moves queen from h5 to f3
+  • Bf8h6: black moves bishop from f8 to h6
+move 14: white moves queen from e2 to h5 capturing black knight at h5 (Qe2xh5 - elapsed: 46.616936s)
+ . ♜ . ♚ . ♝ ♞ ♜
+ ♟︎ ♟︎ ♟︎ . ♟︎ ♟︎ ♟︎ ♟︎
+ . . . ♟︎ ♛ . . .
+ . . . . ♙ . . ♕
+ . . . ♙ . . . ♘
+ . . ♘ . ♗ . . .
+ ♙ ♙ ♙ . . ♙ ♙ ♙
+ ♖ . . . ♔ . . ♖
+
+
+Search result: [-325, nodes: 1448481 tot, 1448481 quies] g7g6: black moves pawn from g7 to g6
+Move path:
+  • g7g6: black moves pawn from g7 to g6
+  • Qh5f3: white moves queen from h5 to f3
+  • Bf8h6: black moves bishop from f8 to h6
+  • e5xd6: white moves pawn from e5 to d6 capturing black pawn at d6
+move 14: black moves pawn from g7 to g6 (g7g6 - elapsed: 14.153884s)
+ . ♜ . ♚ . ♝ ♞ ♜
+ ♟︎ ♟︎ ♟︎ . ♟︎ ♟︎ . ♟︎
+ . . . ♟︎ ♛ . ♟︎ .
+ . . . . ♙ . . ♕
+ . . . ♙ . . . ♘
+ . . ♘ . ♗ . . .
+ ♙ ♙ ♙ . . ♙ ♙ ♙
+ ♖ . . . ♔ . . ♖
+
+
+Search result: [325, nodes: 910498 tot, 910498 quies] Qh5f3: white moves queen from h5 to f3
+Move path:
+  • Qh5f3: white moves queen from h5 to f3
+  • Bf8h6: black moves bishop from f8 to h6
+  • e5xd6: white moves pawn from e5 to d6 capturing black pawn at d6
+  • Bh6xe3: black moves bishop from h6 to e3 capturing white bishop at e3
+move 15: white moves queen from h5 to f3 (Qh5f3 - elapsed: 6.871608s)
+ . ♜ . ♚ . ♝ ♞ ♜
+ ♟︎ ♟︎ ♟︎ . ♟︎ ♟︎ . ♟︎
+ . . . ♟︎ ♛ . ♟︎ .
+ . . . . ♙ . . .
+ . . . ♙ . . . ♘
+ . . ♘ . ♗ ♕ . .
+ ♙ ♙ ♙ . . ♙ ♙ ♙
+ ♖ . . . ♔ . . ♖
+
+
+Search result: [-325, nodes: 2599345 tot, 2599345 quies] Bf8h6: black moves bishop from f8 to h6
+Move path:
+  • Bf8h6: black moves bishop from f8 to h6
+  • e5xd6: white moves pawn from e5 to d6 capturing black pawn at d6
+  • Bh6xe3: black moves bishop from h6 to e3 capturing white bishop at e3
+  • f2xe3: white moves pawn from f2 to e3 capturing black bishop at e3
+move 15: black moves bishop from f8 to h6 (Bf8h6 - elapsed: 18.899269s)
+ . ♜ . ♚ . . ♞ ♜
+ ♟︎ ♟︎ ♟︎ . ♟︎ ♟︎ . ♟︎
+ . . . ♟︎ ♛ . ♟︎ ♝
+ . . . . ♙ . . .
+ . . . ♙ . . . ♘
+ . . ♘ . ♗ ♕ . .
+ ♙ ♙ ♙ . . ♙ ♙ ♙
+ ♖ . . . ♔ . . ♖
+
+
+Search result: [355, nodes: 7471461 tot, 7471461 quies] e5xd6: white moves pawn from e5 to d6 capturing black pawn at d6
+Move path:
+  • e5xd6: white moves pawn from e5 to d6 capturing black pawn at d6
+  • e7xd6: black moves pawn from e7 to d6 capturing white pawn at d6
+  • Nc3e4: white moves knight from c3 to e4
+  • Bh6xe3: black moves bishop from h6 to e3 capturing white bishop at e3
+move 16: white moves pawn from e5 to d6 capturing black pawn at d6 (e5xd6 - elapsed: 57.772160s)
+ . ♜ . ♚ . . ♞ ♜
+ ♟︎ ♟︎ ♟︎ . ♟︎ ♟︎ . ♟︎
+ . . . ♙ ♛ . ♟︎ ♝
+ . . . . . . . .
+ . . . ♙ . . . ♘
+ . . ♘ . ♗ ♕ . .
+ ♙ ♙ ♙ . . ♙ ♙ ♙
+ ♖ . . . ♔ . . ♖
+
+
+Search result: [-350, nodes: 6393777 tot, 6393777 quies] c7xd6: black moves pawn from c7 to d6 capturing white pawn at d6
+Move path:
+  • c7xd6: black moves pawn from c7 to d6 capturing white pawn at d6
+  • Nc3e4: white moves knight from c3 to e4
+  • Rb8c8: black moves rook from b8 to c8
+  • Ke1d1: white moves king from e1 to d1
+move 16: black moves pawn from c7 to d6 capturing white pawn at d6 (c7xd6 - elapsed: 58.397125s)
+ . ♜ . ♚ . . ♞ ♜
+ ♟︎ ♟︎ . . ♟︎ ♟︎ . ♟︎
+ . . . ♟︎ ♛ . ♟︎ ♝
+ . . . . . . . .
+ . . . ♙ . . . ♘
+ . . ♘ . ♗ ♕ . .
+ ♙ ♙ ♙ . . ♙ ♙ ♙
+ ♖ . . . ♔ . . ♖
+
+
+Search result: [350, nodes: 750190 tot, 750190 quies] Nc3e4: white moves knight from c3 to e4
+Move path:
+  • Nc3e4: white moves knight from c3 to e4
+  • Rb8c8: black moves rook from b8 to c8
+  • Ke1d1: white moves king from e1 to d1
+  • Bh6xe3: black moves bishop from h6 to e3 capturing white bishop at e3
+move 17: white moves knight from c3 to e4 (Nc3e4 - elapsed: 7.452804s)
+ . ♜ . ♚ . . ♞ ♜
+ ♟︎ ♟︎ . . ♟︎ ♟︎ . ♟︎
+ . . . ♟︎ ♛ . ♟︎ ♝
+ . . . . . . . .
+ . . . ♙ ♘ . . ♘
+ . . . . ♗ ♕ . .
+ ♙ ♙ ♙ . . ♙ ♙ ♙
+ ♖ . . . ♔ . . ♖
+
+
+Search result: [-325, nodes: 2559280 tot, 2559280 quies] f7f5: black moves pawn from f7 to f5
+Move path:
+  • f7f5: black moves pawn from f7 to f5
+  • Ne4c3: white moves knight from e4 to c3
+  • Bh6xe3: black moves bishop from h6 to e3 capturing white bishop at e3
+  • f2xe3: white moves pawn from f2 to e3 capturing black bishop at e3
+move 17: black moves pawn from f7 to f5 (f7f5 - elapsed: 23.192150s)
+ . ♜ . ♚ . . ♞ ♜
+ ♟︎ ♟︎ . . ♟︎ . . ♟︎
+ . . . ♟︎ ♛ . ♟︎ ♝
+ . . . . . ♟︎ . .
+ . . . ♙ ♘ . . ♘
+ . . . . ♗ ♕ . .
+ ♙ ♙ ♙ . . ♙ ♙ ♙
+ ♖ . . . ♔ . . ♖
+
+
+Search result: [320, nodes: 660250 tot, 660250 quies] Ne4c3: white moves knight from e4 to c3
+Move path:
+  • Ne4c3: white moves knight from e4 to c3
+  • Bh6xe3: black moves bishop from h6 to e3 capturing white bishop at e3
+  • f2xe3: white moves pawn from f2 to e3 capturing black bishop at e3
+  • Rb8c8: black moves rook from b8 to c8
+move 18: white moves knight from e4 to c3 (Ne4c3 - elapsed: 6.588064s)
+ . ♜ . ♚ . . ♞ ♜
+ ♟︎ ♟︎ . . ♟︎ . . ♟︎
+ . . . ♟︎ ♛ . ♟︎ ♝
+ . . . . . ♟︎ . .
+ . . . ♙ . . . ♘
+ . . ♘ . ♗ ♕ . .
+ ♙ ♙ ♙ . . ♙ ♙ ♙
+ ♖ . . . ♔ . . ♖
+
+
+Search result: [-240, nodes: 1292557 tot, 1292557 quies] f5f4: black moves pawn from f5 to f4
+Move path:
+  • f5f4: black moves pawn from f5 to f4
+  • d4d5: white moves pawn from d4 to d5
+  • Qe6e5: black moves queen from e6 to e5
+  • Nh4xg6: white moves knight from h4 to g6 capturing black pawn at g6
+move 18: black moves pawn from f5 to f4 (f5f4 - elapsed: 10.736780s)
+ . ♜ . ♚ . . ♞ ♜
+ ♟︎ ♟︎ . . ♟︎ . . ♟︎
+ . . . ♟︎ ♛ . ♟︎ ♝
+ . . . . . . . .
+ . . . ♙ . ♟︎ . ♘
+ . . ♘ . ♗ ♕ . .
+ ♙ ♙ ♙ . . ♙ ♙ ♙
+ ♖ . . . ♔ . . ♖
+
+
+Search result: [240, nodes: 411515 tot, 411515 quies] d4d5: white moves pawn from d4 to d5
+Move path:
+  • d4d5: white moves pawn from d4 to d5
+  • Qe6e5: black moves queen from e6 to e5
+  • Nh4xg6: white moves knight from h4 to g6 capturing black pawn at g6
+  • h7xg6: black moves pawn from h7 to g6 capturing white knight at g6
+move 19: white moves pawn from d4 to d5 (d4d5 - elapsed: 3.367426s)
+ . ♜ . ♚ . . ♞ ♜
+ ♟︎ ♟︎ . . ♟︎ . . ♟︎
+ . . . ♟︎ ♛ . ♟︎ ♝
+ . . . ♙ . . . .
+ . . . . . ♟︎ . ♘
+ . . ♘ . ♗ ♕ . .
+ ♙ ♙ ♙ . . ♙ ♙ ♙
+ ♖ . . . ♔ . . ♖
+
+
+Search result: [-160, nodes: 141422 tot, 141422 quies] Qe6e5: black moves queen from e6 to e5
+Move path:
+  • Qe6e5: black moves queen from e6 to e5
+  • Ke1d2: white moves king from e1 to d2
+  • f4xe3: black moves pawn from f4 to e3 capturing white bishop at e3
+  • f2xe3: white moves pawn from f2 to e3 capturing black pawn at e3
+move 19: black moves queen from e6 to e5 (Qe6e5 - elapsed: 1.304383s)
+ . ♜ . ♚ . . ♞ ♜
+ ♟︎ ♟︎ . . ♟︎ . . ♟︎
+ . . . ♟︎ . . ♟︎ ♝
+ . . . ♙ ♛ . . .
+ . . . . . ♟︎ . ♘
+ . . ♘ . ♗ ♕ . .
+ ♙ ♙ ♙ . . ♙ ♙ ♙
+ ♖ . . . ♔ . . ♖
+
+
+Search result: [150, nodes: 63999 tot, 63999 quies] Ke1d2: white moves king from e1 to d2
+Move path:
+  • Ke1d2: white moves king from e1 to d2
+  • f4xe3: black moves pawn from f4 to e3 capturing white bishop at e3
+  • f2xe3: white moves pawn from f2 to e3 capturing black pawn at e3
+  • Qe5f6: black moves queen from e5 to f6
+move 20: white moves king from e1 to d2 (Ke1d2 - elapsed: 0.669117s)
+ . ♜ . ♚ . . ♞ ♜
+ ♟︎ ♟︎ . . ♟︎ . . ♟︎
+ . . . ♟︎ . . ♟︎ ♝
+ . . . ♙ ♛ . . .
+ . . . . . ♟︎ . ♘
+ . . ♘ . ♗ ♕ . .
+ ♙ ♙ ♙ ♔ . ♙ ♙ ♙
+ ♖ . . . . . . ♖
+
+
+Search result: [-20, nodes: 31336 tot, 31336 quies] f4xe3: black moves pawn from f4 to e3 capturing white bishop at e3
+Move path:
+  • f4xe3: black moves pawn from f4 to e3 capturing white bishop at e3
+  • Kd2e2: white moves king from d2 to e2
+  • Qe5g5: black moves queen from e5 to g5
+  • Qf3e4: white moves queen from f3 to e4
+move 20: black moves pawn from f4 to e3 capturing white bishop at e3 (f4xe3 - elapsed: 0.355937s)
+ . ♜ . ♚ . . ♞ ♜
+ ♟︎ ♟︎ . . ♟︎ . . ♟︎
+ . . . ♟︎ . . ♟︎ ♝
+ . . . ♙ ♛ . . .
+ . . . . . . . ♘
+ . . ♘ . ♟︎ ♕ . .
+ ♙ ♙ ♙ ♔ . ♙ ♙ ♙
+ ♖ . . . . . . ♖
 
 
 [Event "Charles's chess bot game"]
 [Site "Charles's Computer"]
-[Date "2023.11.27"]
+[Date "2023.11.28"]
 [Round "1"]
 [White "Charles's Bot"]
 [Black "Charles's Bot"]
 [Black "*"]
 
-1. d2d4 d7d6 2. Ng1f3 e7e6 3. c2c4 Nb8c6 4. Nb1c3 Qd8f6 5. Nc3d5 Qf6d8 6. Qd1b3 Ng8f6 7. Qb3b5 Bc8d7 8. Nd5xf6 Qd8xf6 9. Qb5d5 Ra8b8 10. Bc1g5 Qf6g6 11. Bg5f4 Nc6b4 12. Nf3e5 Qg6f5 13. Qd5c5 Nb4c2 14. Ke1d1 Nc2xa1 15. Qc5xc7 Qf5c2 16. Kd1e1 Qc2b1 17. Ke1d2 Qb1xb2 18. Kd2e3 Qb2c3 19. Ne5d3 Na1c2 20. Ke3f3 Rb8c8 
+1. d2d4 d7d6 2. e2e4 Nb8d7 3. Bf1c4 Nd7f6 4. Nb1c3 Bc8e6 5. Bc4d3 Ra8b8 6. Bc1e3 Nf6g4 7. Be3f4 Ng4f6 8. Qd1e2 Qd8d7 9. Ng1f3 Ke8d8 10. e4e5 Nf6h5 11. Bf4e3 Be6f5 12. Bd3xf5 Qd7xf5 13. Nf3h4 Qf5e6 14. Qe2xh5 g7g6 15. Qh5f3 Bf8h6 16. e5xd6 c7xd6 17. Nc3e4 f7f5 18. Ne4c3 f5f4 19. d4d5 Qe6e5 20. Ke1d2 f4xe3 
+
 ```
